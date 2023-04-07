@@ -4,7 +4,7 @@
 
     from Alpha_Vision import BilinearForm
 
-# Параметры и применение:
+## Параметры:
 `BilinearForm` принимает следующие параметры:
 * `mat` - Объект класса `Matrix` (Подробнее об этом классе можно прочитать [здесь](https://github.com/FastestDan/AlphaVision/wiki/Matrix))
 * `vec1` - Объект класса `Vector` (Подробнее об этом классе можно прочитать [здесь](https://github.com/FastestDan/AlphaVision/wiki/Vector))
