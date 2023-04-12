@@ -9,11 +9,11 @@
 *  `veclist` - Список объектов класса `Vector`. Все вектора в списке имеют одинаковую размерность
 
 Пример создания векторного пространства:
-
-    vector1 = Vector([[a1], [a2], [a3]])
-    vector2 = Vector([[b1], [b2], [b3]])
-    a = VectorSpace([vector1, vector2])
-
+```Python
+vector1 = Vector([[a1], [a2], [a3]])
+vector2 = Vector([[b1], [b2], [b3]])
+a = VectorSpace([vector1, vector2])
+```
 ## Методы:
 ### Функция `scalar_product`
 
