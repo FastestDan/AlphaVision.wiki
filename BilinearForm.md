@@ -1,9 +1,9 @@
 `BilinearForm` - Метод, позволяющий найти билинейную форму матрицы
 # Использование
 Метод можно импортировать из `Alpha_Vision` следующим образом:
-
-    from Alpha_Vision import BilinearForm
-
+```Python
+from Alpha_Vision import BilinearForm
+```
 ## Параметры
 `BilinearForm` принимает следующие параметры:
 * `mat` - Объект класса `Matrix` (Подробнее об этом классе можно прочитать [здесь](https://github.com/FastestDan/AlphaVision/wiki/Matrix))
@@ -11,8 +11,9 @@
 * `vec2` - Объект класса `Vector`
 
 Пример использования:
-
-    mat = Matrix([[a11, a12, a13], [a21, a22, a23], [a31, a32, a33]])
-    vec1 = Vector([[b1], [b2], [b3]])
-    vec2 = Vector([[c1], [c2], [c3]])
-    bilform = BilinearForm(mat, vec1, vec2)
+```Python
+mat = Matrix([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+vec1 = Vector([[10], [11], [12]])
+vec2 = Vector([[13], [14], [15]])
+bilform = BilinearForm(mat, vec1, vec2)
+```
