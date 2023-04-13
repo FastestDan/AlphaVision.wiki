@@ -1,3 +1,3 @@
-Welcome to the AlphaVision wiki!
+Добро пожаловать в документацию AlphaVision!
 
-Here you can learn everything about AlphaVision, a graphical engine brought to you by X-Corporaiton
+Здесь собрана вся информация о AlphaVision, графическом движке, созданным X-Corporaiton
