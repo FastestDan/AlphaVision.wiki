@@ -1,9 +1,9 @@
 `VectorSpace` - Класс, позволяющий создавать векторные пространства
 
 # Использование
-Класс можно импортировать из `Alpha_Vision` следующим образом:
+Класс можно импортировать из `DimensionModule` следующим образом:
 ```Python
-import Alpha_Vision.VectorSpace as VectorSpace
+from DimensionModule import VectorSpace
 ```
 ## Параметры
 `VectorSpace` имеет следующие параметры:
