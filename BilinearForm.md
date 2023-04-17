@@ -1,8 +1,8 @@
 `BilinearForm` - Метод, позволяющий найти билинейную форму матрицы
 # Использование
-Метод можно импортировать из `Alpha_Vision` следующим образом:
+Метод можно импортировать из `DimensionModule` следующим образом:
 ```Python
-from Alpha_Vision import BilinearForm
+from DimensionModule import BilinearForm
 ```
 ## Параметры
 `BilinearForm` принимает следующие параметры:
