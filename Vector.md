@@ -1,9 +1,9 @@
 `Vector` - Класс, наследуемый от класса `Matrix`. Позволяет создавать вектора размерности m
 
 # Использование
-Класс можно импортировать из `Alpha_Vision` следующим образом:
+Класс можно импортировать из `DimensionModule` следующим образом:
 ```Python
-import Alpha_Vision.Vector as Vector
+from DimensionModule import Vector
 ```
 ## Параметры
 `Vector` имеет следующие параметры:
