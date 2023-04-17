@@ -3,7 +3,7 @@
 # Использование
 Класс можно импортировать из `Alpha_Vision` следующим образом:
 ```Python
-import Alpha_Vision.Point as Point
+from DimensionModule import Point
 ```
 ## Параметры
 `Point` имеет следующие параметры:
