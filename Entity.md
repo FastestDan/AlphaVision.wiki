@@ -1,0 +1,59 @@
+`Entity` - Класс, позволяющий создавать матрицы размерности m*n
+
+# Использование
+Класс можно импортировать из `CoreModule` следующим образом:
+```Python    
+from CoreModule import Entity
+```
+## Параметры
+`Entity` имеет следующие параметры:
+*  `cs` - `CoordinateSystem` Список списков вещественных чисел [здесь](https://github.com/FastestDan/AlphaVision/wiki/CoordinateSystem)
+*  `id` - `Identifier` Количество строк в матрице [здесь](https://github.com/FastestDan/AlphaVision/wiki/CoordinateSystem)
+*  `properties` - Словарь, хранящий в себе свойства объекта
+
+Пример создания матрицы 2*3:
+```Python
+id = Identifier()
+point1 = Point([[0], [1], [0]])
+vec1 = Vector([[5], [2], [9]])
+vec2 = Vector([[9], [1], [6]])
+vec3 = Vector([[13], [0], [10]])
+vecspace = VectorSpace([vec1, vec2, vec3])
+cs = CoordinateSystem(point1, vecspace)
+a = Entity(cs, id)
+```
+
+## Методы:
+### Функция `set_property`
+На вход принимает свойство типа `str` и любое значение. При вызове записывает свойство и его значение в `properties`
+
+Пример:
+```Python    
+prop = "PowerUp"
+val = "Get"
+Entity.set_property(prop, val)
+```
+### Функция `get_property`
+На вход принимает свойство типа `str`. Возвращает его значение из `properties`
+
+Пример:
+```Python
+prop = "PowerUp"
+val = Entity.get_property(prop)
+```
+
+Также к элементам `properties` можно обратиться следующим образом:
+```Python
+prop = "PowerUp"
+val = Entity[prop]
+val1 = Entity.prop    # val == val1
+```
+
+### Функция `remove_property`
+На вход принимает свойство типа `str`. При вызове удаляет свойство и его значение из `properties`
+
+Пример:
+```Python
+prop = "PowerUp"
+Entity.remove_property(prop)
+```
