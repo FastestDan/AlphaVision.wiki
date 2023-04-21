@@ -1,4 +1,4 @@
-`Entity` - Класс, позволяющий создавать матрицы размерности m*n
+`Entity` - Класс, позволяющий создавать различные сущности
 
 # Использование
 Класс можно импортировать из `CoreModule` следующим образом:
@@ -7,11 +7,11 @@ from CoreModule import Entity
 ```
 ## Параметры
 `Entity` имеет следующие параметры:
-*  `cs` - `CoordinateSystem` Список списков вещественных чисел [здесь](https://github.com/FastestDan/AlphaVision/wiki/CoordinateSystem)
-*  `id` - `Identifier` Количество строк в матрице [здесь](https://github.com/FastestDan/AlphaVision/wiki/CoordinateSystem)
+*  `cs` - `CoordinateSystem` Список списков вещественных чисел (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/CoordinateSystem))
+*  `id` - `Identifier` Количество строк в матрице (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/CoordinateSystem))
 *  `properties` - Словарь, хранящий в себе свойства объекта
 
-Пример создания матрицы 2*3:
+Пример создания сущности:
 ```Python
 id = Identifier()
 point1 = Point([[0], [1], [0]])
