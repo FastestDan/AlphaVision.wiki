@@ -15,7 +15,7 @@ a = EntitiesList([Entity1, Entity2, Entity3])
 
 ## Методы:
 ### Функция `append`
-На вход принимает свойство типа `str` и любое значение. При вызове записывает свойство и его значение в `properties`
+На вход принимает объект типа `Entity`. При вызове добавляет объект в список сущностей.
 
 Пример:
 ```Python    
@@ -27,11 +27,11 @@ vec2 = Vector([[9], [1], [6]])
 vec3 = Vector([[13], [0], [10]])
 vecspace = VectorSpace([vec1, vec2, vec3])
 cs = CoordinateSystem(point1, vecspace)
-Entity4 = Entity(cs, id)
+Entity4 = Entity(cs)
 a.append(Entity4)
 ```
 ### Функция `remove`
-На вход принимает свойство типа `str`. Возвращает его значение из `properties`
+На вход принимает объект типа `Entity`. При вызове удаляет объект из списка сущностей.
 
 Пример:
 ```Python    
@@ -39,28 +39,26 @@ a = EntitiesList([Entity1, Entity2, Entity3, Entity4])
 a.remove(Entity4)
 ```
 
-Также к элементам `properties` можно обратиться следующим образом:
-```Python
-prop = "PowerUp"
-val = Entity[prop]
-val1 = Entity.prop    # val == val1
-```
-
 ### Функция `get`
-На вход принимает свойство типа `str`. При вызове удаляет свойство и его значение из `properties`
+На вход принимает объект типа `Identifier`. Возвращает `Entity`, имеющий заданный `Identifier`
 
 Пример:
 ```Python
-prop = "PowerUp"
-Entity.remove_property(prop)
+Entity1 = Entity(cs1)  # identifier = 510
+Entity2 = Entity(cs1)  # identifier = 42
+a = EntitiesList([Entity1, Entity2])
+id = 510
+res = a.get(id) # res = Entity1
 ```
-
-Также к элементам `properties` можно обратиться следующим образом:
+Также к элементам `entities` можно обратиться следующим образом:
 ```Python
-prop = "PowerUp"
-val = Entity[prop]
-val1 = Entity.prop    # val == val1
+Entity1 = Entity(cs1)  # identifier = 510
+Entity2 = Entity(cs2)  # identifier = 42
+a = EntitiesList([Entity1, Entity2])
+id = 510
+res = a[id] # res = Entity1
 ```
 
 ### Функция `exec`
+На вход принимает функцию из класса `Entity`. При вызове выполняет заданную функцию.
 ### CONSTRUCTION IS IN PROGRESS...
