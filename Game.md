@@ -1,1 +1,66 @@
-###CONSTRUCTION IS IN PROGRESS...
+`Game` - Класс, который отвечает за работу программы.
+
+# Использование
+Класс можно импортировать из `CoreModule` следующим образом:
+
+```Python
+from CoreModule import Game
+```
+## Параметры
+`Game` имеет следующие параметры:
+*  `cs` - Объект класса `CoordinateSystem` (Подробнее о классе [здесь](https://github.com/FastestDan/AlphaVision/wiki/CoordinateSystem))
+*  `entities` - Объект класса `EntitiesList` (Подробнее о классе [здесь](https://github.com/FastestDan/AlphaVision/wiki/EntitiesList))
+
+Пример инициализации игры:
+```Python
+point1 = Point([[0], [1], [0]])
+vec1 = Vector([[5], [2], [9]])
+vec2 = Vector([[9], [1], [6]])
+vec3 = Vector([[13], [0], [10]])
+vecspace = VectorSpace([vec1, vec2, vec3])
+cs = CoordinateSystem(point1, vecspace)
+entity = Entity(cs)
+enlist = EntitiesList([entity])
+point2 = Point([[2], [9], [1])
+cs2 = CoordinateSystem(point2, vecspace)
+a = Game(cs2, enlist)
+```
+
+## Методы:
+### Функция `run`
+Является скриптом запуска программы
+Пример:
+```Python
+a = Game(cs, enlist)
+a.run()
+```
+### Функция `update`
+Является скриптом обновления программы.
+Пример:
+```Python
+a = Game(cs, enlist)
+a.update()
+```
+### Функция `exit`
+Является скриптом закрытия программы
+Пример:
+```Python
+a = Game(cs, enlist)
+a.exit()
+```
+### Функция `get_entity_class`
+При вызове возвращает объект класса `GameEntity`, добавляя при этом в `entities` новый `Entity`
+Пример:
+```Python
+a = Game(cs, enlist)
+b = a.get_entity_class()
+```
+
+### Функция `get_entity_ray`
+При вызове возвращает объект класса `GameRay`
+Пример:
+```Python
+a = Game(cs, enlist)
+b = a.get_entity_ray()
+```
+### CONSTRUCTION IS IN PROGRESS...
