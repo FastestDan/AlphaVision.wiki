@@ -20,7 +20,7 @@ vec2 = Vector([[9], [1], [6]])
 vec3 = Vector([[13], [0], [10]])
 vecspace = VectorSpace([vec1, vec2, vec3])
 cs = CoordinateSystem(point1, vecspace)
-a = Entity(cs, id)
+a = Entity(cs)
 ```
 
 ## Методы:
@@ -28,25 +28,28 @@ a = Entity(cs, id)
 На вход принимает свойство типа `str` и любое значение. При вызове записывает свойство и его значение в `properties`
 
 Пример:
-```Python    
+```Python
+a = Entity(cs)    
 prop = "PowerUp"
 val = "Get"
-Entity.set_property(prop, val)
+a.set_property(prop, val)
 ```
 ### Функция `get_property`
 На вход принимает свойство типа `str`. Возвращает его значение из `properties`
 
 Пример:
 ```Python
+a = Entity(cs)             # properties = {"PowerUp": "Get"}
 prop = "PowerUp"
-val = Entity.get_property(prop)
+val = a.get_property(prop) # val = "Get"
 ```
 
 Также к элементам `properties` можно обратиться следующим образом:
 ```Python
+a = Entity(cs)   # properties = {"PowerUp": "Get"}
 prop = "PowerUp"
-val = Entity[prop]
-val1 = Entity.prop    # val == val1
+val = a[prop]    # val = "Get"
+val1 = a.prop    # val1 = val = "Get"
 ```
 
 ### Функция `remove_property`
@@ -54,6 +57,7 @@ val1 = Entity.prop    # val == val1
 
 Пример:
 ```Python
+a = Entity(cs)             # properties = {"PowerUp": "Get"}
 prop = "PowerUp"
-Entity.remove_property(prop)
+a.remove_property(prop)
 ```
