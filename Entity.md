@@ -13,7 +13,6 @@ from CoreModule import Entity
 
 Пример создания сущности:
 ```Python
-id = Identifier()
 point1 = Point([[0], [1], [0]])
 vec1 = Vector([[5], [2], [9]])
 vec2 = Vector([[9], [1], [6]])
