@@ -13,6 +13,7 @@ Game.get_object_class()
 *  `cs` - Объект класса `CoordinateSystem` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/CoordinateSystem))
 *  `id` - Объект класса `Identifier` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/Identifier))
 *  `properties` - Словарь, хранящий в себе свойства объекта
+
 При инициализации `GameObject` принимает объект класса `Vector` (Подробнее о классе [здесь](https://github.com/FastestDan/AlphaVision/wiki/Identifier)) и записывает его в `properties`.
 
 Пример инициализации игрового объекта:
