@@ -49,18 +49,33 @@ a = Game(cs, enlist)
 a.exit()
 ```
 ### Функция `get_entity_class`
-При вызове возвращает объект класса `GameEntity`, добавляя при этом в `entities` новый `Entity`
+При вызове возвращает класс `GameEntity` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameEntity))
 Пример:
 ```Python
 a = Game(cs, enlist)
 b = a.get_entity_class()
 ```
 
-### Функция `get_entity_ray`
-При вызове возвращает объект класса `GameRay`
+### Функция `get_ray_class`
+При вызове возвращает класс `GameRay` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameRay))
 Пример:
 ```Python
 a = Game(cs, enlist)
-b = a.get_entity_ray()
+b = a.get_ray_class()
 ```
-### CONSTRUCTION IS IN PROGRESS...
+
+### Функция `get_object_class`
+При вызове возвращает класс `GameObject` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameObject))
+Пример:
+```Python
+a = Game(cs, enlist)
+b = a.get_object_class()
+```
+
+### Функция `get_camera_class`
+При вызове возвращает класс `GameCamera` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameClass))
+Пример:
+```Python
+a = Game(cs, enlist)
+b = a.get_camera_class()
+```
