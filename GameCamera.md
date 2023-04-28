@@ -5,25 +5,27 @@
 
 ```Python
 from CoreModule import Game
-Game.get_entity_class()
+Game.get_camera_class()
 ```
 ## Параметры
-`GameEntity` имеет следующие параметры:
-*  `cs` - `CoordinateSystem` Список списков вещественных чисел (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/CoordinateSystem))
-*  `id` - `Identifier` Количество строк в матрице (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/CoordinateSystem))
-*  `properties` - Словарь, хранящий в себе свойства объекта
+`GameCamera` имеет следующие параметры:
+*  `pos` - Объект класса `Point` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/Point))
+*  `fov` - Вещественное число
+*  `drawdist` - Вещественное число
 
-Пример инициализации игровой сущности:
+При инициализации `GameCamera` принимает объект либо класса `Point`, символизирующий позицию камеры, либо класса `Vector` (Подробнее о классе [здесь](https://github.com/FastestDan/AlphaVision/wiki/Vector)), символизирующий направление обзора камеры
+
+Пример инициализации игровой камеры:
 ```Python
 game = Game(cs, enlist)
-game_entity = game.get_entity_class()
-a = game_entity()
+game_camera = game.get_camera_class()
+point = Point([0, 0, 0])
+fov = 120.0
+drawdist = 50.0
+vec = Vector([1, 2, 3])
+a = game_camera(point, fov, drawdist, vec)
 ```
-
-При инициализации `GameEntity`, объект этого класса добавляется в список сущностей `entities` класса `Game`
 
 ## Методы:
 ### Наследуемые
-Являясь наследником класса `Entity`, `GameEntity` имеет все методы `Entity`. О классе `Entity` и о его методах рассказывается [здесь](https://github.com/FastestDan/AlphaVision/wiki/Entity)
-
-### CONSTRUCTION IS IN PROGRESS...
+Являясь наследником класса `GameObject`, `GameCamera` имеет все методы `GameObject`. О классе `GameObject` и о его методах рассказывается [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameObject)
