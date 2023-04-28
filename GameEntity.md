@@ -9,8 +9,8 @@ Game.get_entity_class()
 ```
 ## Параметры
 `GameEntity` имеет следующие параметры:
-*  `cs` - `CoordinateSystem` Список списков вещественных чисел (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/CoordinateSystem))
-*  `id` - `Identifier` Количество строк в матрице (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/CoordinateSystem))
+*  `cs` - Объект класса `CoordinateSystem` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/CoordinateSystem))
+*  `id` - Объект класса `Identifier` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/Identifier))
 *  `properties` - Словарь, хранящий в себе свойства объекта
 
 Пример инициализации игровой сущности:
