@@ -11,7 +11,7 @@ from CoreModule import Ray
 *  `initpt` - Объект класса `Point`. (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/Point))
 *  `dir` - Объект класса `Vector`. (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/Vector))
 
-Пример создания точки:
+Пример создания луча:
 ```Python
 point1 = Point([[0], [1], [0]])
 vec1 = Vector([[5], [2], [9]])
