@@ -1,4 +1,4 @@
-`EntitiesList` - Класс, позволяющий создавать список сущностей
+`EntitiesList` - Класс, позволяющий создавать список сущностей. Наследуется от стандартного метода `list`
 # Использование
 Класс можно импортировать из `CoreModule` следующим образом:
 ```Python    
@@ -14,30 +14,8 @@ a = EntitiesList([Entity1, Entity2, Entity3])
 ```
 
 ## Методы:
-### Функция `append`
-На вход принимает объект типа `Entity`. При вызове добавляет объект в список сущностей.
-
-Пример:
-```Python    
-a = EntitiesList([Entity1, Entity2, Entity3])
-id = Identifier()
-point1 = Point([[0], [1], [0]])
-vec1 = Vector([[5], [2], [9]])
-vec2 = Vector([[9], [1], [6]])
-vec3 = Vector([[13], [0], [10]])
-vecspace = VectorSpace([vec1, vec2, vec3])
-cs = CoordinateSystem(point1, vecspace)
-Entity4 = Entity(cs)
-a.append(Entity4)
-```
-### Функция `remove`
-На вход принимает объект типа `Entity`. При вызове удаляет объект из списка сущностей.
-
-Пример:
-```Python    
-a = EntitiesList([Entity1, Entity2, Entity3, Entity4])
-a.remove(Entity4)
-```
+### Наследуемые функции
+Являясь наследником `list`, `EntitiesList` имеет все методы `list`.
 
 ### Функция `get`
 На вход принимает объект типа `Identifier`. Возвращает `Entity`, имеющий заданный `Identifier`
@@ -60,5 +38,10 @@ res = a[id] # res = Entity1
 ```
 
 ### Функция `exec`
-На вход принимает функцию из класса `Entity`. При вызове выполняет заданную функцию.
-### CONSTRUCTION IS IN PROGRESS...
+На вход принимает функцию из класса `Entity`. При вызове применяет заданную функцию на все элементы `entities`
+```Python
+a = EntitiesList([Entity1, Entity2])
+prop = "Power Up"
+val = "Get"
+a.exec(set_property(prop, val))
+```
