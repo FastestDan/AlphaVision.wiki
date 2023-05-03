@@ -38,10 +38,10 @@ res = a[id] # res = Entity1
 ```
 
 ### Функция `exec`
-На вход принимает функцию из класса `Entity`. При вызове применяет заданную функцию на все элементы `entities`
+На вход принимает функцию из класса `Entity` и два аргумента. При вызове применяет заданную функцию на все элементы `entities`
 ```Python
 a = EntitiesList([Entity1, Entity2])
 prop = "Power Up"
 val = "Get"
-a.exec(set_property(prop, val))
+a.exec(Entity.set_property, prop, val)
 ```
