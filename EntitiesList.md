@@ -19,22 +19,22 @@ a = EntitiesList()
 
 Пример:
 ```Python
-entity1 = Entity(cs1)  # identifier = 510
-entity2 = Entity(cs1)  # identifier = 42
+entity1 = Entity(cs1)  # identifier = 0
+entity2 = Entity(cs1)  # identifier = 1
 a = EntitiesList()
 a.append(entity1)
 a.append(entity2)
-id = 510
+id = 0
 res = a.get(Identifier(id)) # res = Entity1
 ```
 Также к элементам `entities` можно обратиться следующим образом:
 ```Python
-entity1 = Entity(cs1)  # identifier = 510
-entity2 = Entity(cs1)  # identifier = 42
+entity1 = Entity(cs1)  # identifier = 0
+entity2 = Entity(cs1)  # identifier = 1
 a = EntitiesList()
 a.append(entity1)
 a.append(entity2)
-id = 510
+id = 0
 res = a[Identifier(id)] # res = Entity1
 ```
 
