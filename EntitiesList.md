@@ -4,13 +4,10 @@
 ```Python    
 from CoreModule import EntitiesList
 ```
-## Параметры
-`Entity` имеет следующие параметры:
-*  `entities` - Список объектов класса `Entity` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/Entity))
 
 Пример создания списка сущностей:
 ```Python
-a = EntitiesList([Entity1, Entity2, Entity3])
+a = EntitiesList()
 ```
 
 ## Методы:
@@ -18,23 +15,27 @@ a = EntitiesList([Entity1, Entity2, Entity3])
 Являясь наследником `list`, `EntitiesList` имеет все методы `list`.
 
 ### Функция `get`
-На вход принимает объект типа `Identifier`. Возвращает `Entity`, имеющий заданный `Identifier`
+На вход принимает объект класса `Identifier` (Подробнее про `Identifier` [здесь](https://github.com/FastestDan/AlphaVision/wiki/Identifier)). Возвращает `Entity`, имеющий заданный `Identifier` (Подробнее про `Entity` [здесь](https://github.com/FastestDan/AlphaVision/wiki/Entity))
 
 Пример:
 ```Python
-Entity1 = Entity(cs1)  # identifier = 510
-Entity2 = Entity(cs1)  # identifier = 42
-a = EntitiesList([Entity1, Entity2])
+entity1 = Entity(cs1)  # identifier = 510
+entity2 = Entity(cs1)  # identifier = 42
+a = EntitiesList()
+a.append(entity1)
+a.append(entity2)
 id = 510
-res = a.get(id) # res = Entity1
+res = a.get(Identifier(id)) # res = Entity1
 ```
 Также к элементам `entities` можно обратиться следующим образом:
 ```Python
-Entity1 = Entity(cs1)  # identifier = 510
-Entity2 = Entity(cs2)  # identifier = 42
-a = EntitiesList([Entity1, Entity2])
+entity1 = Entity(cs1)  # identifier = 510
+entity2 = Entity(cs1)  # identifier = 42
+a = EntitiesList()
+a.append(entity1)
+a.append(entity2)
 id = 510
-res = a[id] # res = Entity1
+res = a[Identifier(id)] # res = Entity1
 ```
 
 ### Функция `exec`
