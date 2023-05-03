@@ -28,7 +28,8 @@ a = Game(cs2, enlist)
 
 ## Методы:
 ### Функция `run`
-Является скриптом запуска программы
+Является скриптом запуска программы.
+
 Пример:
 ```Python
 a = Game(cs, enlist)
@@ -36,13 +37,15 @@ a.run()
 ```
 ### Функция `update`
 Является скриптом обновления программы.
+
 Пример:
 ```Python
 a = Game(cs, enlist)
 a.update()
 ```
 ### Функция `exit`
-Является скриптом закрытия программы
+Является скриптом закрытия программы.
+
 Пример:
 ```Python
 a = Game(cs, enlist)
@@ -50,6 +53,7 @@ a.exit()
 ```
 ### Функция `get_entity_class`
 При вызове возвращает класс `GameEntity` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameEntity))
+
 Пример:
 ```Python
 a = Game(cs, enlist)
@@ -58,6 +62,7 @@ b = a.get_entity_class()
 
 ### Функция `get_ray_class`
 При вызове возвращает класс `GameRay` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameRay))
+
 Пример:
 ```Python
 a = Game(cs, enlist)
@@ -66,6 +71,7 @@ b = a.get_ray_class()
 
 ### Функция `get_object_class`
 При вызове возвращает класс `GameObject` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameObject))
+
 Пример:
 ```Python
 a = Game(cs, enlist)
@@ -74,6 +80,7 @@ b = a.get_object_class()
 
 ### Функция `get_camera_class`
 При вызове возвращает класс `GameCamera` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameClass))
+
 Пример:
 ```Python
 a = Game(cs, enlist)
