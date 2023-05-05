@@ -30,25 +30,37 @@ a = Entity(cs)
 ```Python
 a = Entity(cs)    
 prop = "PowerUp"
-val = "Get"
+val = "QuadShot"
 a.set_property(prop, val)
 ```
+
+Также присваивание свойств можно производит следующим образом:
+
+```Python
+a = Entity(cs1)
+b = Entity(cs2)
+prop = "Lives"
+val = 5
+a.prop = val
+b[prop] = val
+```
+
 ### Функция `get_property`
 На вход принимает свойство типа `str`. Возвращает его значение из `properties`
 
 Пример:
 ```Python
-a = Entity(cs)             # properties = {"PowerUp": "Get"}
+a = Entity(cs)             # properties = {"PowerUp": "MegaMush"}
 prop = "PowerUp"
-val = a.get_property(prop) # val = "Get"
+val = a.get_property(prop) # val = "MegaMush"
 ```
 
 Также к элементам `properties` можно обратиться следующим образом:
 ```Python
-a = Entity(cs)   # properties = {"PowerUp": "Get"}
+a = Entity(cs)   # properties = {"PowerUp": "MegaMush"}
 prop = "PowerUp"
-val = a[prop]    # val = "Get"
-val1 = a.prop    # val1 = val = "Get"
+val = a[prop]    # val = "MegaMush"
+val1 = a.prop    # val1 = val = "MegaMush"
 ```
 
 ### Функция `remove_property`
@@ -56,7 +68,17 @@ val1 = a.prop    # val1 = val = "Get"
 
 Пример:
 ```Python
-a = Entity(cs)             # properties = {"PowerUp": "Get"}
+a = Entity(cs)             # properties = {"PowerUp": "That Damn 4th Chaos Emerald"}
 prop = "PowerUp"
 a.remove_property(prop)
+```
+
+### Функция `is_property_exist`
+На вход принимает свойство типа `str`. При вызове возвращает `True`, если такое свойство существует у сущности, и `False`, если свойство не существует.
+
+Пример:
+```Python
+a = Entity(cs)
+prop = "MonsterType"
+a.is_property_exist(prop)
 ```
