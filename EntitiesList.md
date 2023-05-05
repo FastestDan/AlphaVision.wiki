@@ -39,12 +39,12 @@ res = a[Identifier(id)] # res = Entity1
 ```
 
 ### Функция `exec`
-На вход принимает функцию из класса `Entity` и два аргумента. При вызове применяет заданную функцию на все элементы `entities`
+На вход принимает функцию и аргументы. При вызове применяет заданную функцию на все элементы `entities`
 ```Python
 a = EntitiesList()
 a.append(entity1)
 a.append(entity2)
 prop = "Power Up"
-val = "Get"
+val = "Hyper Speed"
 a.exec(Entity.set_property, prop, val)
 ```
