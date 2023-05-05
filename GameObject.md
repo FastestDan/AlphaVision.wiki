@@ -9,12 +9,11 @@ Game.get_object_class()
 ```
 ## Параметры
 `GameObject` имеет следующие параметры:
-*  `pos` - Объект класса `Point` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/Point))
+*  `pos` - Объект класса `Point` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/Point)) Обозначает позицию объекта.
+*  `direction` - Объект класса `Vector` (Подробнее о классе [здесь](https://github.com/FastestDan/AlphaVision/wiki/Vector)) Обозначает направление объекта.
 *  `cs` - Объект класса `CoordinateSystem` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/CoordinateSystem))
 *  `id` - Объект класса `Identifier` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/Identifier))
 *  `properties` - Словарь, хранящий в себе свойства объекта
-
-При инициализации `GameObject` принимает объект класса `Vector` (Подробнее о классе [здесь](https://github.com/FastestDan/AlphaVision/wiki/Identifier)) и записывает его в `properties`.
 
 Пример инициализации игрового объекта:
 ```Python
@@ -31,6 +30,7 @@ a = game_object(point, vec)
 
 ### Функция `move`
 На вход принимает объект класса `Vector`. При вызове перемещает объект по направлению заданного вектора.
+
 Пример:
 ```Python
 game = Game(cs, enlist)
@@ -42,7 +42,8 @@ vec1 = Vector([3, 3, 3])
 a.move(vec1)
 ```
 ### Функция `planar_rotate`
-На вход принимает кортеж из двух целых чисел, задающих плоскость, и значение угла в виде вещественного числа. При вызове поворачивает объект в заданной плоскости на заданный угол
+На вход принимает список из двух целых чисел, задающих плоскость, и значение угла в виде вещественного числа. При вызове поворачивает объект в заданной плоскости на заданный угол
+
 Пример: 
 ```Python
 game = Game(cs, enlist)
@@ -50,13 +51,14 @@ game_object = game.get_object_class()
 vec = Vector([[1, 2, 3]])
 point = Point([0, 0, 0])
 a = game_object(point, vec)
-indices = (1, 2)
+indices = [1, 2]
 angle = 45.0
 a.planar_rotate(inds, angle)
 ```
 
 ### Функция `rotate_3d`
-На вход принимает кортеж из трёх вещественных чисел, обозначающих значения углов. При вызове поворачивает объект на заданные углы.
+На вход принимает список из трёх вещественных чисел, обозначающих значения углов. При вызове поворачивает объект на заданные углы.
+
 Пример:
 ```Python
 game = Game(cs, enlist)
@@ -67,11 +69,12 @@ a = game_object(point, vec)
 angle1 = 12.6
 angle2 = 90.0
 angle3 = 45.5
-a.rotate_3d((angle1, angle2, angle3))
+a.rotate_3d([angle1, angle2, angle3])
 ```
 
 ### Функция `set_position`
 На вход принимает объект класса `Point`. При вызове устанавливает положение объекта в пространстве.
+
 Пример:
 ```Python
 game = Game(cs, enlist)
@@ -84,7 +87,8 @@ a.set_position(point2)
 ```
 
 ### Функция `set_direction`
-На вход принимает объект класса `Vector`. При вызове устанавливает направление объекта
+На вход принимает объект класса `Vector`. При вызове устанавливает направление объекта.
+
 Пример:
 ```Python
 game = Game(cs, enlist)
