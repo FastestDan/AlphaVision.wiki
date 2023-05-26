@@ -11,10 +11,10 @@ a = EntitiesList()
 ```
 
 ## Методы:
-### Наследуемые функции
+### Наследуемые
 Являясь наследником `list`, `EntitiesList` имеет все методы `list`.
 
-### Функция `get`
+### Метод `get`
 На вход принимает объект класса `Identifier` (Подробнее про `Identifier` [здесь](https://github.com/FastestDan/AlphaVision/wiki/Identifier)). Возвращает `Entity`, имеющий заданный `Identifier` (Подробнее про `Entity` [здесь](https://github.com/FastestDan/AlphaVision/wiki/Entity))
 
 Пример:
@@ -38,7 +38,7 @@ id = 0
 res = a[Identifier(id)] # res = Entity1
 ```
 
-### Функция `exec`
+### Метод `exec`
 На вход принимает функцию и аргументы. При вызове применяет заданную функцию на все элементы `entities`
 ```Python
 a = EntitiesList()
