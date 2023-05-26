@@ -23,7 +23,7 @@ a = Entity(cs)
 ```
 
 ## Методы:
-### Функция `set_property`
+### Метод `set_property`
 На вход принимает свойство типа `str` и любое значение. При вызове записывает свойство и его значение в `properties`
 
 Пример:
@@ -45,7 +45,7 @@ a.prop = val
 b[prop] = val
 ```
 
-### Функция `get_property`
+### Метод `get_property`
 На вход принимает свойство типа `str`. Возвращает его значение из `properties`
 
 Пример:
@@ -63,7 +63,7 @@ val = a[prop]    # val = "MegaMush"
 val1 = a.prop    # val1 = val = "MegaMush"
 ```
 
-### Функция `remove_property`
+### Метод `remove_property`
 На вход принимает свойство типа `str`. При вызове удаляет свойство и его значение из `properties`
 
 Пример:
@@ -73,7 +73,7 @@ prop = "PowerUp"
 a.remove_property(prop)
 ```
 
-### Функция `is_property_exist`
+### Метод `is_property_exist`
 На вход принимает свойство типа `str`. При вызове возвращает `True`, если такое свойство существует у сущности, и `False`, если свойство не существует.
 
 Пример:
