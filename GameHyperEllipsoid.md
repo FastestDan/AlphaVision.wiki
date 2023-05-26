@@ -9,8 +9,8 @@ Game.get_hyper_ellipsoid_class()
 ```
 ## Параметры
 `GameHyperEllipsoid` имеет следующие параметры:
-*  `pos` - Объект класса `Point` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/Point)) Обозначает позицию гиперэллипса.
-*  `direction` - Объект класса `Vector` (Подробнее о классе [здесь](https://github.com/FastestDan/AlphaVision/wiki/Vector)) Обозначает нормаль гиперэллипса.
+*  `position` - Объект класса `Point` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/Point)) Обозначает позицию гиперэллипса.
+*  `direction` - Объект класса `Vector` (Подробнее о классе [здесь](https://github.com/FastestDan/AlphaVision/wiki/Vector)) Обозначает направление гиперэллипса.
 *  `cs` - Объект класса `CoordinateSystem` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/CoordinateSystem))
 *  `id` - Объект класса `Identifier` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/Identifier))
 *  `properties` - Словарь, хранящий в себе свойства гиперэллипса.
