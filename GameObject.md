@@ -28,7 +28,7 @@ a = game_object(point, vec)
 ### Наследуемые
 Являясь наследником класса `GameEntity`, `GameObject` имеет все методы `GameEntity`. О классе `GameEntity` и о его методах рассказывается [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameEntity)
 
-### Функция `move`
+### Метод `move`
 На вход принимает объект класса `Vector`. При вызове перемещает объект по направлению заданного вектора.
 
 Пример:
@@ -41,7 +41,7 @@ a = game_object(point, vec)
 vec1 = Vector([3, 3, 3])
 a.move(vec1)
 ```
-### Функция `planar_rotate`
+### Метод `planar_rotate`
 На вход принимает список из двух целых чисел, задающих плоскость, и значение угла в виде вещественного числа. При вызове поворачивает объект в заданной плоскости на заданный угол
 
 Пример: 
@@ -56,7 +56,7 @@ angle = 45.0
 a.planar_rotate(inds, angle)
 ```
 
-### Функция `rotate_3d`
+### Метод `rotate_3d`
 На вход принимает список из трёх вещественных чисел, обозначающих значения углов. При вызове поворачивает объект на заданные углы.
 
 Пример:
@@ -72,7 +72,7 @@ angle3 = 45.5
 a.rotate_3d([angle1, angle2, angle3])
 ```
 
-### Функция `set_position`
+### Метод `set_position`
 На вход принимает объект класса `Point`. При вызове устанавливает положение объекта в пространстве.
 
 Пример:
@@ -86,7 +86,7 @@ point2 = Point([1, 0, 1])
 a.set_position(point2)
 ```
 
-### Функция `set_direction`
+### Метод `set_direction`
 На вход принимает объект класса `Vector`. При вызове устанавливает направление объекта.
 
 Пример:
@@ -98,4 +98,18 @@ point = Point([0, 0, 0])
 a = game_object(point, vec)
 vec2 = Vector([1, 0, 1])
 a.set_direction(point2)
+```
+
+### Метод `intersection_distance`
+На вход принимает объект класса `Ray` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/Ray)). При вызове возвращает расстояние от начала луча до точки пересечения луча с объектом. В данном классе возвращает `0`.
+
+Пример:
+```Python
+game = Game(cs, enlist)
+game_object = game.get_object_class()
+vec = Vector([[1, 2, 3]])
+point = Point([0, 0, 0])
+a = game_object(point, vec)
+ray = Ray(coordinate_system, initpt, dir)
+b = a.intersection_distance(ray)
 ```
