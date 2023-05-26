@@ -27,7 +27,7 @@ a = Game(cs2, enlist)
 ```
 
 ## Методы:
-### Функция `run`
+### Метод `run`
 Является скриптом запуска программы.
 
 Пример:
@@ -35,7 +35,7 @@ a = Game(cs2, enlist)
 a = Game(cs, enlist)
 a.run()
 ```
-### Функция `update`
+### Метод `update`
 Является скриптом обновления программы.
 
 Пример:
@@ -43,7 +43,7 @@ a.run()
 a = Game(cs, enlist)
 a.update()
 ```
-### Функция `exit`
+### Метод `exit`
 Является скриптом закрытия программы.
 
 Пример:
@@ -51,7 +51,7 @@ a.update()
 a = Game(cs, enlist)
 a.exit()
 ```
-### Функция `get_entity_class`
+### Метод `get_entity_class`
 При вызове возвращает класс `GameEntity` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameEntity))
 
 Пример:
@@ -60,7 +60,7 @@ a = Game(cs, enlist)
 b = a.get_entity_class()
 ```
 
-### Функция `get_ray_class`
+### Метод `get_ray_class`
 При вызове возвращает класс `GameRay` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameRay))
 
 Пример:
@@ -69,7 +69,7 @@ a = Game(cs, enlist)
 b = a.get_ray_class()
 ```
 
-### Функция `get_object_class`
+### Метод `get_object_class`
 При вызове возвращает класс `GameObject` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameObject))
 
 Пример:
@@ -78,11 +78,29 @@ a = Game(cs, enlist)
 b = a.get_object_class()
 ```
 
-### Функция `get_camera_class`
-При вызове возвращает класс `GameCamera` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameClass))
+### Метод `get_camera_class`
+При вызове возвращает класс `GameCamera` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameCamera))
 
 Пример:
 ```Python
 a = Game(cs, enlist)
 b = a.get_camera_class()
+```
+
+### Метод `get_hyper_plane_class`
+При вызове возвращает класс `GameHyperPlane` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameHyperPlane))
+
+Пример:
+```Python
+a = Game(cs, enlist)
+b = a.get_hyper_plane_class()
+```
+
+### Метод `get_hyper_ellipsoid_class`
+При вызове возвращает класс `GameHyperEllipsoid` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameHyperEllipsoid))
+
+Пример:
+```Python
+a = Game(cs, enlist)
+b = a.get_hyper_ellipsoid_class()
 ```
