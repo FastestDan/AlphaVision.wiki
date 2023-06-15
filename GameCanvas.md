@@ -29,7 +29,7 @@ myscreen = curses.initscr()
 a.draw(myscreen)
 ```
 ### Метод `update`
-Является скриптом обновления программы. На входе принимает объект класса `GameCamera` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameCamera)) и объект класса `EntitiesList` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/EntitiesList))
+Является скриптом обновления программы. На входе принимает объект класса `GameCamera` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/GameCamera)) и объект класса `EntitiesList` (Подробнее [здесь](https://github.com/FastestDan/AlphaVision/wiki/EntitiesList)) При вызове обновляет расстояния в `distances`
 
 Пример:
 ```Python
